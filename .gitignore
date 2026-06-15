@@ -1,0 +1,30 @@
+# WorkBuddy local project data
+.workbuddy/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# MATLAB
+*.asv
+*.m~*
+slprj/
+*.slxc
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Temp
+*.tmp
+*.log
+*.bak
+*~
